@@ -17,6 +17,10 @@ rescue
   raise LoadError, 'Fully compatible TracePoint API required'
 end
 
+unless defined?(RubyVM::InstructionSequence)
+  raise LoadError, 'RubyVM::InstructionSequence required'
+end
+
 require 'power_assert/context'
 require 'power_assert/configuration'
 require 'power_assert/version'
