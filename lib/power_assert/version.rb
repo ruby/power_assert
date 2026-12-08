@@ -1,3 +1,3 @@
 module PowerAssert
-  VERSION = "3.1.1dev"
+  VERSION = "3.1.1"
 end
